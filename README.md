@@ -19,6 +19,12 @@
 
 ---
 
+I'm a **Generative AI Developer** focused on building practical applications with Python and modern AI technologies. I enjoy exploring how large language models can be used to solve real problems—from document-based question answering and retrieval workflows to intelligent agents and AI-powered learning tools.
+
+My work and learning interests include **LLM applications, Retrieval-Augmented Generation (RAG), prompt engineering, embeddings, semantic search, AI agents, and LLM evaluation**. I also experiment with open-source models and tools such as **Ollama** and **Hugging Face**, and continuously improve my projects through hands-on development.
+
+I'm driven by curiosity, continuous learning, and building AI solutions that are useful, understandable, and accessible.
+
 ## Featured Projects
 
 | Project | What it does | Stack / Focus |
