@@ -14,7 +14,12 @@
 ---
 
 ## Professional Summary
-I build applications that make AI concepts practical and easier to explore. My interests include **LLM applications, Retrieval-Augmented Generation (RAG), prompt engineering, embeddings, AI agents, and LLM evaluation**. I also work with open-source tools such as **Ollama** and **Hugging Face**.
+
+I'm a **Generative AI Developer** specializing in building AI-powered applications using **Python, Large Language Models (LLMs), and modern AI frameworks**.
+
+My technical focus includes **Retrieval-Augmented Generation (RAG), AI agents, prompt engineering, embeddings, semantic search, and LLM evaluation**. I work with technologies such as **Ollama, Hugging Face, FastAPI, Streamlit, and Gradio** to develop interactive AI solutions, explore intelligent workflows, and turn emerging AI technologies into practical applications.
+
+I'm continuously expanding my expertise in **Agentic AI, multi-agent systems, and LLMOps**, with a focus on building useful, reliable, and well-structured AI applications.
 
 ## Featured Projects
 
