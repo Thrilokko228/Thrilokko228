@@ -60,7 +60,16 @@ I build practical AI applications that turn ideas into useful, interactive exper
 
 ## 📌 More From My GitHub
 
-I also work on machine-learning projects, including [Movie Review Sentiment Analysis](https://github.com/Thrilokko228/Movie-Review-Sentiment-Analysis), [House Price Prediction](https://github.com/Thrilokko228/house-price-prediction), and [Loan Eligibility Classifier](https://github.com/Thrilokko228/loan-eligibility-classifier).
+**Machine Learning**
+- [Movie Review Sentiment Analysis](https://github.com/Thrilokko228/Movie-Review-Sentiment-Analysis) — sentiment classification using machine-learning techniques.
+- [House Price Prediction](https://github.com/Thrilokko228/house-price-prediction) — a regression-based prediction project.
+- [Loan Eligibility Classifier](https://github.com/Thrilokko228/loan-eligibility-classifier) — a classification project for loan eligibility.
+
+**Web & Backend Development**
+- [LocalFix Backend](https://github.com/Thrilokko228/localfix-backend) — a Flask and SQLite backend for service-provider and booking workflows.
+- [Online Complaint Registration and Management System](https://github.com/Thrilokko228/Online-Complaint-Registration-And-Management-System) — a web-based complaint registration and management project.
+
+I also maintain internship, workshop, and programming-practice repositories on my GitHub profile.
 
 ---
 
