@@ -13,8 +13,7 @@
 
 ---
 
-## What I Build
-
+## Professional Summary
 I build applications that make AI concepts practical and easier to explore. My interests include **LLM applications, Retrieval-Augmented Generation (RAG), prompt engineering, embeddings, AI agents, and LLM evaluation**. I also work with open-source tools such as **Ollama** and **Hugging Face**.
 
 ## Featured Projects
