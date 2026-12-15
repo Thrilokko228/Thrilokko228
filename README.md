@@ -1,72 +1,176 @@
-<h1 align="center">Hi, I'm KOTAPATI VENKATA THRILOK 👋</h1>
+<div align="center">
 
-<h3 align="center">Generative AI Developer | Python · LLMs · RAG · AI Agents</h3>
+# 👋 Hey, I'm KOTAPATI VENKATA THRILOK
 
-<p align="center">
-  Building practical AI applications and interactive tools with Python and modern AI technologies.
-</p>
+### Generative AI Developer · Python Developer · AI Builder
 
-<p align="center">
-  <a href="https://github.com/Thrilokko228">GitHub</a> ·
-  <a href="https://huggingface.co/thrilokkotapati">Hugging Face</a>
-</p>
+I build practical AI applications with LLMs, RAG, AI agents, and open-source tools.
+
+<a href="https://github.com/Thrilokko228"><img src="https://img.shields.io/badge/GitHub-Thrilokko228-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/kotapati-venkata-thrilok-062875264/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+<a href="https://huggingface.co/thrilokkotapati"><img src="https://img.shields.io/badge/Hugging%20Face-Profile-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=22C55E&center=true&vCenter=true&width=650&lines=Generative+AI+%26+Agentic+AI;Building+RAG+Applications;Exploring+LLMs+%26+AI+Agents;Learning+by+Building+Real+Projects" alt="Typing introduction"/>
+
+</div>
 
 ---
 
-## Professional Summary
+## 🚀 About Me
 
-I'm a **Generative AI Developer** specializing in building AI-powered applications using **Python, Large Language Models (LLMs), and modern AI frameworks**.
+- Focused on **Generative AI, Agentic AI, and Python application development**.
+- Building projects around **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI agents**.
+- Interested in reliable AI systems, model evaluation, prompt engineering, and local-first AI.
+- Exploring open-source AI tools and turning concepts into practical, usable applications.
 
-My technical focus includes **Retrieval-Augmented Generation (RAG), AI agents, prompt engineering, embeddings, semantic search, and LLM evaluation**. I work with technologies such as **Ollama, Hugging Face, FastAPI, Streamlit, and Gradio** to develop interactive AI solutions, explore intelligent workflows, and turn emerging AI technologies into practical applications.
+## 🧩 Featured Projects
 
-I'm continuously expanding my expertise in **Agentic AI, multi-agent systems, and LLMOps**, with a focus on building useful, reliable, and well-structured AI applications.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Featured Projects
+### 📚 [RAG Evaluation & Monitoring](https://github.com/Thrilokko228/rag-evaluation-and-monitoring)
 
-| Project | Overview | Technologies |
-|---|---|---|
-| [RAG Evaluation & Monitoring](https://github.com/Thrilokko228/rag-evaluation-and-monitoring) · [Live demo](https://thrilokkotapati-rag-evaluation.static.hf.space/) | Upload PDFs, ask document-grounded questions, inspect retrieval, and explore RAG evaluation and monitoring. The public demo provides the interface; live backend features depend on the private service being online. | Python, Streamlit, FastAPI, Ollama |
-| [THRILOK AI Learning Lab](https://github.com/Thrilokko228/THRILOK-AI-LEARNING-LAB) | Interactive learning platform with 53 AI/ML topics, visual explanations, Python examples, quizzes, and algorithm playgrounds. | JavaScript, AI/ML |
-| [Transformer GPT AI Studio](https://github.com/Thrilokko228/TRANSFORMER-GPT-AI-STUDIO) | Explore attention, tokenization, transformer components, embeddings, RAG, and small models trained for educational demonstrations. | React, Vite, FastAPI, NumPy |
-| [LLM Eval Arena](https://github.com/Thrilokko228/llm-eval-arena) | Compare LLM responses using text-similarity and context-grounding indicators. | JavaScript, ROUGE-L, BLEU |
-| [AI Prompt Score Tester](https://github.com/Thrilokko228/ai-prompt-score-tester) | Evaluate, improve, and compare prompts with scoring, optimization, and prompt history. | Python, Gradio, Gemini |
-| [AI Image Generation Studio](https://github.com/Thrilokko228/ai-image-generation-studio) | Create images from text prompts, refine prompts, explore styles, and manage generated images. | Python, Gradio, Gemini |
+A document-grounded RAG application for PDF ingestion, question answering, retrieval inspection, and evaluation.
 
-## More Projects
+**Stack:** Python · FastAPI · Streamlit · Ollama · ChromaDB
 
-**Machine Learning**
-- [Movie Review Sentiment Analysis](https://github.com/Thrilokko228/Movie-Review-Sentiment-Analysis) — sentiment classification using TF-IDF and Logistic Regression.
-- [House Price Prediction](https://github.com/Thrilokko228/house-price-prediction) — browser-based linear regression demonstration using sample data.
-- [Loan Eligibility Classifier](https://github.com/Thrilokko228/loan-eligibility-classifier) — browser-based Logistic Regression demo trained on synthetic data; educational use only.
+[Live demo](https://thrilokkotapati-rag-evaluation.static.hf.space/)
 
-**Other Development**
-- [AI Marketing A/B Testing](https://github.com/Thrilokko228/ai-marketing-ab-testing) — experiment tracking, campaign metrics, and statistical A/B testing.
-- [LocalFix Backend](https://github.com/Thrilokko228/localfix-backend) — Flask API for service-provider search and booking workflows.
-- [Online Complaint Registration System](https://github.com/Thrilokko228/Online-Complaint-Registration-And-Management-System) — web-based complaint management project.
+</td>
+<td width="50%" valign="top">
 
-## Technical Skills
+### 🧠 [THRILOK AI Learning Lab](https://github.com/Thrilokko228/THRILOK-AI-LEARNING-LAB)
 
-| Area | Technologies |
+An interactive learning platform with visual explanations, Python examples, quizzes, and AI/ML topic explorations.
+
+**Stack:** JavaScript · HTML · CSS · AI/ML concepts
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [Transformer GPT AI Studio](https://github.com/Thrilokko228/TRANSFORMER-GPT-AI-STUDIO)
+
+An educational AI studio for exploring transformer architecture, attention, tokenization, embeddings, and LLM concepts.
+
+**Stack:** React · Vite · FastAPI · Python
+
+</td>
+<td width="50%" valign="top">
+
+### ⚖️ [LLM Eval Arena](https://github.com/Thrilokko228/llm-eval-arena)
+
+A tool for comparing language-model responses with text-similarity and context-grounding indicators.
+
+**Stack:** JavaScript · LLM evaluation · ROUGE-L · BLEU
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ✍️ [AI Prompt Score Tester](https://github.com/Thrilokko228/ai-prompt-score-tester)
+
+A prompt evaluation tool to score, compare, and improve prompts.
+
+**Stack:** Python · Gradio
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 [AI Image Generation Studio](https://github.com/Thrilokko228/ai-image-generation-studio)
+
+An interface for generating images from text prompts and exploring prompt variations and styles.
+
+**Stack:** Python · Gradio
+
+</td>
+</tr>
+</table>
+
+## 🔬 More Projects
+
+| Project | What it explores |
 |---|---|
-| Generative AI | LLMs, RAG, Prompt Engineering, Embeddings, Semantic Search, AI Agents |
-| Programming | Python, Java, JavaScript, SQL, C |
-| Web & APIs | FastAPI, Flask, React (basic), Node.js (basic), HTML, CSS |
-| AI Tools | Ollama, Hugging Face, Streamlit, Gradio |
-| Databases | MySQL, MongoDB, SQLite |
-| Developer Tools | Git, GitHub, VS Code |
+| [Movie Review Sentiment Analysis](https://github.com/Thrilokko228/Movie-Review-Sentiment-Analysis) | Text classification and sentiment analysis |
+| [House Price Prediction](https://github.com/Thrilokko228/house-price-prediction) | Machine-learning regression |
+| [Loan Eligibility Classifier](https://github.com/Thrilokko228/loan-eligibility-classifier) | Classification concepts and model predictions |
+| [AI Marketing A/B Testing](https://github.com/Thrilokko228/ai-marketing-ab-testing) | Experiment analysis and A/B testing |
+| [LocalFix Backend](https://github.com/Thrilokko228/localfix-backend) | Flask API and service-provider workflows |
+| [Online Complaint Registration System](https://github.com/Thrilokko228/Online-Complaint-Registration-And-Management-System) | Web-based complaint management |
 
-## Current Interests
+## 🛠️ Skills & Technologies
 
-- Building and evaluating reliable RAG applications.
-- Exploring agentic AI and multi-agent systems.
-- Learning LLMOps practices for testing and monitoring.
-- Experimenting with local and open-source language models.
+**Generative AI & LLMs**
 
-## Connect
+![Generative AI](https://img.shields.io/badge/Generative%20AI-8A2BE2?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-6A5ACD?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-2563EB?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-0F766E?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-0891B2?style=flat-square)
+![Semantic Search](https://img.shields.io/badge/Semantic%20Search-0D9488?style=flat-square)
 
-<p>
-  <a href="https://github.com/Thrilokko228">GitHub</a> ·
-  <a href="https://huggingface.co/thrilokkotapati">Hugging Face</a>
-</p>
+**Programming Languages**
 
-<p align="center"><i>Learn continuously. Build thoughtfully. Improve with every project.</i></p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+
+**Frameworks, APIs & Web**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-Basic-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-Basic-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**AI Tools, Data & Developer Tools**
+
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+## 📈 GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Thrilokko228&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thrilokko228&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=Thrilokko228&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+</div>
+
+## 🎯 Currently Exploring
+
+- Agentic AI and multi-agent collaboration
+- RAG quality, evaluation, and monitoring
+- LLM application security and prompt-injection defense
+- Open-source and local language models
+- Building useful AI products with Python
+
+---
+
+<div align="center">
+
+### 🤝 Let's Connect
+
+Open to learning, collaborating, and building practical AI solutions.
+
+<a href="https://www.linkedin.com/in/kotapati-venkata-thrilok-062875264/">LinkedIn</a> ·
+<a href="https://huggingface.co/thrilokkotapati">Hugging Face</a> ·
+<a href="https://github.com/Thrilokko228">GitHub</a>
+
+*Think. Build. Learn. Repeat.*
+
+</div>
