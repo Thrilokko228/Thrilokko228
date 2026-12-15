@@ -18,10 +18,13 @@ I build practical AI applications with LLMs, RAG, AI agents, and open-source too
 
 ## 🚀 About Me
 
-- Focused on **Generative AI, Agentic AI, and Python application development**.
-- Building projects around **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI agents**.
-- Interested in reliable AI systems, model evaluation, prompt engineering, and local-first AI.
-- Exploring open-source AI tools and turning concepts into practical, usable applications.
+I'm a **Generative AI Developer** focused on building practical, Python-powered AI applications. I enjoy exploring how modern AI models can be used to solve real problems and create useful products.
+
+- Develop AI applications using **Python, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG)**.
+- Explore **AI agents and agentic workflows** that can understand tasks, use tools, and work through multi-step problems.
+- Work with **prompt engineering, embeddings, and semantic search** to improve how AI applications retrieve and use information.
+- Experiment with **open-source models and local AI tools** to build accessible, privacy-conscious solutions.
+- Turn what I learn into hands-on projects, continuously improving my skills through building and experimentation.
 
 ## 🧩 Featured Projects
 
