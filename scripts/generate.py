@@ -58,7 +58,7 @@ def pixel_portrait(p):
  return "".join(out)
 def github_data():
  if not TOKEN: raise RuntimeError("GITHUB_TOKEN is required")
- q="""query($login:String!){user(login:$login){name login repositories(ownerAffiliations:OWNER,first:100,privacy:PUBLIC,orderBy:{field:UPDATED_AT,direction:DESC}){totalCount nodes{name description url stargazerCount primaryLanguage{name} isPrivate}} contributionsCollection{totalCommitContributions restrictedContributionsCount totalPullRequestContributions totalIssueContributions contributionCalendar{totalContributions weeks{contributionDays{contributionCount date}}}} pinnedItems(first:4,types:REPOSITORY){nodes{... on Repository{name description url stargazerCount primaryLanguage{name} isPrivate}}}}}"""
+ q="""query($login:String!){user(login:$login){name login repositories(ownerAffiliations:[OWNER],first:100,privacy:PUBLIC,orderBy:{field:UPDATED_AT,direction:DESC}){totalCount nodes{name description url stargazerCount primaryLanguage{name} isPrivate}} contributionsCollection{totalCommitContributions restrictedContributionsCount totalPullRequestContributions totalIssueContributions contributionCalendar{totalContributions weeks{contributionDays{contributionCount date}}}} pinnedItems(first:4,types:[REPOSITORY]){nodes{... on Repository{name description url stargazerCount primaryLanguage{name} isPrivate}}}}}"""
  r=requests.post("https://api.github.com/graphql",json={"query":q,"variables":{"login":USER}},headers={"Authorization":f"Bearer {TOKEN}","Accept":"application/vnd.github+json"},timeout=30)
  r.raise_for_status(); data=r.json()
  if data.get("errors"): raise RuntimeError(str(data["errors"]))
