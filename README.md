@@ -43,3 +43,10 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
   <img alt="Social links and terminal footer" src="assets/footer-dark.svg" width="100%">
 </picture>
+
+<div align="center">
+  <a href="https://www.instagram.com/reel/Dg9WRUtP7p1/">Instagram</a> ·
+  <a href="https://github.com/Thrilokko228">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/kotapati-venkata-thrilok-062875264/">LinkedIn</a> ·
+  <a href="mailto:thrilokkotapati@gmail.com">Email</a>
+</div>
