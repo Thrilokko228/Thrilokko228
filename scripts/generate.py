@@ -58,7 +58,7 @@ def pixel_portrait(p):
  return "".join(out)
 def github_data():
  if not TOKEN: raise RuntimeError("GITHUB_TOKEN is required")
- q="""query($login:String!){user(login:$login){name login repositories(ownerAffiliations:OWNER,first:100,privacy:PUBLIC,orderBy:{field:UPDATED_AT,direction:DESC}){totalCount nodes{name description url stargazerCount primaryLanguage{name} isPrivate}} contributionsCollection{totalCommitContributions restrictedContributionsCount totalPullRequestContributions totalIssueContributions contributionCalendar{totalContributions weeks{contributionDays{contributionCount date}}}} pullRequests(first:1){totalCount} issues(first:1){totalCount} pinnedItems(first:4,types:REPOSITORY){nodes{... on Repository{name description url stargazerCount primaryLanguage{name} isPrivate}}}}}"""
+ q="""query($login:String!){user(login:$login){name login repositories(ownerAffiliations:OWNER,first:100,privacy:PUBLIC,orderBy:{field:UPDATED_AT,direction:DESC}){totalCount nodes{name description url stargazerCount primaryLanguage{name} isPrivate}} contributionsCollection{totalCommitContributions restrictedContributionsCount totalPullRequestContributions totalIssueContributions contributionCalendar{totalContributions weeks{contributionDays{contributionCount date}}}} pinnedItems(first:4,types:REPOSITORY){nodes{... on Repository{name description url stargazerCount primaryLanguage{name} isPrivate}}}}}"""
  r=requests.post("https://api.github.com/graphql",json={"query":q,"variables":{"login":USER}},headers={"Authorization":f"Bearer {TOKEN}","Accept":"application/vnd.github+json"},timeout=30)
  r.raise_for_status(); data=r.json()
  if data.get("errors"): raise RuntimeError(str(data["errors"]))
@@ -97,9 +97,11 @@ def stats(p,d):
  maxv=max([v for _,v in vals]+[1])
  for i,(label,v) in enumerate(vals):
   y=67+i*48; b+=text(25,y+12,label,11,p["muted"],600)+text(180,y+12,str(v),12,p["fg"],700)
-  n=max(1,round(150*v/maxv)) if v else 0
-  for j in range(min(15,math.ceil(n/10))):
-   b+=rect(225+j*13,y,9,RED[min(4,j//3)])
+  n=round(5*v/maxv) if v else 0
+  for j in range(5):
+   for k in range(5):
+    fill=RED[min(4,j)] if k < n else p["grid"]
+    b+=rect(235+j*15,y+3+k*7,10,5,fill)
  b+=text(465,35,"LANGUAGES  /  REPOSITORY MIX",14,p["red"],700)
  lang=d["languages"] or [{"name":"No language data","pct":100}]
  colors=RED+["#777777"]
@@ -116,9 +118,18 @@ def streak(p,d):
   x=25+(i%52)*16; y=62+(i//52)*16
   count=day["contributionCount"]; shade=RED[min(4,count)] if count else p["grid"]
   b+=f'<rect class="pixel" style="animation-delay:{(i%52)*.008:.3f}s" x="{x}" y="{y}" width="11" height="11" rx="2" fill="{shade}"/>'
- b+=text(25,193,f'TOTAL  {cal["totalContributions"]}',12,p["fg"],700)
- b+=text(260,193,"CURRENT STREAK  GitHub calendar",12,p["muted"])
- b+=text(600,193,"LONGEST STREAK  GitHub calendar",12,p["muted"])
+ counts=[1 if x["contributionCount"]>0 else 0 for x in days]
+ current=0
+ for active in reversed(counts):
+  if active: current+=1
+  else: break
+ longest=run=0
+ for active in counts:
+  run=run+1 if active else 0
+  longest=max(longest,run)
+ b+=text(25,207,f'TOTAL  {cal["totalContributions"]}',12,p["fg"],700)
+ b+=text(260,207,f'CURRENT STREAK  {current} days',12,p["muted"])
+ b+=text(600,207,f'LONGEST STREAK  {longest} days',12,p["muted"])
  return b
 def projects(p,d):
  b=text(25,35,"$ gh repo list --pinned",16,p["red"],700)
@@ -143,12 +154,12 @@ def footer(p):
  return b
 def main():
  d=github_data()
- save("hero",hero,DARK,1000,220,"hero")
- save("about",about,DARK,1000,270,"about")
- save("stack",stack,DARK,1000,190,"stack")
- save("stats",lambda p:stats(p,d),DARK,1000,310,"stats")
- save("streak",lambda p:streak(p,d),DARK,1000,220,"streak")
- save("projects",lambda p:projects(p,d),DARK,1000,270,"projects")
- save("footer",footer,DARK,1000,190,"footer")
+ save("hero",hero,1000,220,"hero")
+ save("about",about,1000,270,"about")
+ save("stack",stack,1000,190,"stack")
+ save("stats",lambda p:stats(p,d),1000,310,"stats")
+ save("streak",lambda p:streak(p,d),1000,230,"streak")
+ save("projects",lambda p:projects(p,d),1000,270,"projects")
+ save("footer",footer,1000,190,"footer")
  print("Generated 14 theme-aware SVGs from live GitHub data.")
 if __name__=="__main__": main()
