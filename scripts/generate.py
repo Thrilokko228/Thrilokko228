@@ -25,13 +25,14 @@ MILESTONES=[
  "Turning AI concepts into usable projects"
 ]
 def esc(x): return html.escape(str(x or ""),quote=True)
-def rect(x,y,s,c,opacity=1): return f'<rect x="{x}" y="{y}" width="{s}" height="{s}" rx="1.2" fill="{c}" opacity="{opacity}"/>'
+def rect(x,y,s,c,opacity=1): return f'<rect class="pixel" style="animation-delay:{((int(x)+int(y))%24)*.035:.2f}s" x="{x}" y="{y}" width="{s}" height="{s}" rx="1.2" fill="{c}" opacity="{opacity}"/>'
 def base(w,h,t):
  return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img"><title>{esc(t)}</title><defs><style>
- @keyframes pop{{0%{{opacity:0;transform:scale(.2)}}65%{{opacity:1;transform:scale(1.12)}}100%{{opacity:1;transform:scale(1)}}}}
- @keyframes sweep{{0%{{opacity:.15}}50%{{opacity:1}}100%{{opacity:.15}}}}
+ @keyframes assemble{{0%{{opacity:0;transform:scale(.15)}}18%{{opacity:1;transform:scale(1)}}72%{{opacity:1;transform:scale(1)}}100%{{opacity:0;transform:scale(.15)}}}}
+ @keyframes sweep{{0%{{opacity:0;transform:translateX(0)}}20%{{opacity:.55}}100%{{opacity:0;transform:translateX(820px)}}}}
  @keyframes pulse{{0%,100%{{opacity:.35}}50%{{opacity:1}}}}
- .pixel{{transform-box:fill-box;transform-origin:center;animation:pop .55s both;}}
+ .pixel{{transform-box:fill-box;transform-origin:center;animation:assemble 9s ease-in-out infinite;}}
+ .scan{{animation:sweep 5s ease-in-out infinite;}}
  .glow{{animation:sweep 3s ease-in-out infinite}}
  text{{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}}
  </style></defs>'''
@@ -105,9 +106,14 @@ def stats(p,d):
  b+=text(465,35,"LANGUAGES  /  REPOSITORY MIX",14,p["red"],700)
  lang=d["languages"] or [{"name":"No language data","pct":100}]
  colors=RED+["#777777"]
+ shades=["#ff334f","#d72b45","#a52238","#7a1b2c","#4c111c"]
+ cumulative=[]; running=0
+ for item in lang:
+  running+=item["pct"]; cumulative.append(running)
  for i in range(100):
   x=465+(i%10)*18; y=60+(i//10)*18
-  b+=rect(x,y,13,13,colors[min(4,int(i/100*5))])
+  idx=next((j for j,limit in enumerate(cumulative) if i < limit),len(cumulative)-1)
+  b+=rect(x,y,13,13,shades[idx%len(shades)])
  for i,l in enumerate(lang):
   b+=rect(665,64+i*27,10,10,colors[i%len(colors)])+text(685,74+i*27,f'{l["name"]}  {l["pct"]}%',12,p["fg"])
  return b
@@ -127,6 +133,7 @@ def streak(p,d):
  for active in counts:
   run=run+1 if active else 0
   longest=max(longest,run)
+ b+='<rect class="scan" x="22" y="58" width="14" height="112" rx="4" fill="'+p["red"]+'" opacity=".5"/>'
  b+=text(25,207,f'TOTAL  {cal["totalContributions"]}',12,p["fg"],700)
  b+=text(260,207,f'CURRENT STREAK  {current} days',12,p["muted"])
  b+=text(600,207,f'LONGEST STREAK  {longest} days',12,p["muted"])
