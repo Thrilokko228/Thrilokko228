@@ -7,7 +7,7 @@
 I build practical AI applications with LLMs, RAG, AI agents, and open-source tools.
 
 <a href="https://github.com/Thrilokko228"><img src="https://img.shields.io/badge/GitHub-Thrilokko228-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/kotapati-venkata-thrilok-062875264/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/kotapati-venkata-thrilok/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
 <a href="https://huggingface.co/thrilokkotapati"><img src="https://img.shields.io/badge/Hugging%20Face-Profile-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=22C55E&center=true&vCenter=true&width=650&lines=Generative+AI+%26+Agentic+AI;Building+RAG+Applications;Exploring+LLMs+%26+AI+Agents;Learning+by+Building+Real+Projects" alt="Typing introduction"/>
@@ -170,7 +170,7 @@ An interface for generating images from text prompts and exploring prompt variat
 
 Open to learning, collaborating, and building practical AI solutions.
 
-<a href="https://www.linkedin.com/in/kotapati-venkata-thrilok-062875264/">LinkedIn</a> ·
+<a href="https://www.linkedin.com/in/kotapati-venkata-thrilok/">LinkedIn</a> ·
 <a href="https://huggingface.co/thrilokkotapati">Hugging Face</a> ·
 <a href="https://github.com/Thrilokko228">GitHub</a>
 
